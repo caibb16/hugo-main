@@ -52,7 +52,7 @@ math: true
   rotate_half $(x_m) = [-x_{m,d/2}, ..., -x_{m,d-1}, x_{m,0}, ..., x_{m,d/2-1}]$  
   表示为复数形式：$x_m = [x_{m,0} + i * x_{m,d/2}, x_{m,1} + i * x_{m,d/2+1}, ..., x_{m,d/2-1} + i * x_{m,d-1}]$  
   rotate_half $(x_m) = [-x_{m,d/2} + i * x_{m,0}, -x_{m,d/2+1} + i * x_{m,1}, ..., -x_{m,d-1} + i * x_{m,d/2-1}]$  
-  则$i*x_m$表示为：$i*x_m =$ rotate_half $(x_m)$
+  则$i * x_m$表示为：$i * x_m =$ rotate_half $(x_m)$
   - 最终位置编码：$f(x_m,m) = x_m \cdot \cos(m\theta_i) +$ rotate_half $(x_m) \cdot \sin(m\theta_i)$
 2. 代码如下：
   - $\theta_i = base^{-2i/d}$
